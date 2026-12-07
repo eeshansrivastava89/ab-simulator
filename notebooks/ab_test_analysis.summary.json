@@ -4,22 +4,22 @@
   "metrics": [
     {
       "label": "Completion Time",
-      "value": "+3.3s",
-      "delta": "+58.6%",
+      "value": "+3.2s",
+      "delta": "+57.6%",
       "delta_direction": "up",
       "context": "p=0.000, significant"
     },
     {
       "label": "Completion Rate",
       "value": "71%",
-      "delta": "-19.7%",
+      "delta": "-19.8%",
       "delta_direction": "down",
       "context": "vs 89% control"
     },
     {
       "label": "Repeat Rate",
       "value": "57%",
-      "delta": "-5.9pp",
+      "delta": "-5.6pp",
       "delta_direction": "down",
       "context": "vs 62% control"
     },
@@ -30,25 +30,25 @@
     }
   ],
   "raw_stats": {
-    "p_value": 0.000271,
-    "cohens_d": 0.4143,
-    "mean_a": 5.609,
+    "p_value": 0.000309,
+    "cohens_d": 0.4099,
+    "mean_a": 5.646,
     "mean_b": 8.895,
-    "std_a": 7.585,
+    "std_a": 7.577,
     "std_b": 8.298,
-    "completion_rate_a": 0.8889,
+    "completion_rate_a": 0.8895,
     "completion_rate_b": 0.7136,
-    "repeat_rate_a": 0.625,
+    "repeat_rate_a": 0.6213,
     "repeat_rate_b": 0.5658,
-    "observed_power": 0.9581,
-    "srm_p_value": 0.231302
+    "observed_power": 0.955,
+    "srm_p_value": 0.251914
   },
   "warnings": [
     "Significant drop in completion rate (89% \u2192 71%)"
   ],
   "methodology": "Welch's t-test (primary), Chi-square (completion rate), Z-test (repeat rate)",
-  "power_analysis": "96% power \u2014 need 93 per group for 80%",
-  "sample_size_a": 168,
+  "power_analysis": "96% power \u2014 need 95 per group for 80%",
+  "sample_size_a": 169,
   "sample_size_b": 152,
-  "generated_at": "2026-12-07T01:36:08.367268Z"
+  "generated_at": "2026-12-07T10:44:26.417177Z"
 }
